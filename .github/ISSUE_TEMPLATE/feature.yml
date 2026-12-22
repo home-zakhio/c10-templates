@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest an idea for this project
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to suggest a feature!
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One line about the feature.
+      placeholder: e.g. Export to CSV
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: Paste any logs here.
+      render: shell
+  - type: dropdown
+    id: areas
+    attributes:
+      label: Areas
+      description: Which areas does this touch?
+      multiple: true
+      options:
+        - Canvas
+        - Runner
+        - CLI
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: Please confirm.
+      options:
+        - label: I agree to follow the Code of Conduct
+          required: true
+        - label: I searched existing issues
